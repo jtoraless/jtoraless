@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**jtoraless/jtoraless** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# José Torales
 
-Here are some ideas to get you started:
+Computer Systems Analysis student and technology professional based in Asunción, Paraguay.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My technical focus lies at the intersection of artificial intelligence, software engineering, and computer architecture.
+
+### Areas of interest
+
+- Artificial Intelligence & Machine Learning
+- Inference Engines & Model Optimization
+- Computer Architecture
+- Computational Efficiency
+- Intelligent Systems
+
+### Professional background
+
+IT infrastructure, systems integration, technology management, and consulting.
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/jtoraless/)
